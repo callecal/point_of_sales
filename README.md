@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Point of Sales
 
 Sistem kasir berbasis Laravel + Inertia + React untuk transaksi penjualan, inventory audit, purchasing, finance, CRM, loyalty, dan observability operasional — dengan dukungan multi-warehouse, PPN, dan offline mode.
@@ -187,3 +188,6 @@ Pastikan `php artisan test` lulus sebelum PR.
 ## Lisensi
 
 MIT License
+=======
+# POS
+>>>>>>> 2a29c5b7fa70f981a0f27b113aea1aa11d72f94c
