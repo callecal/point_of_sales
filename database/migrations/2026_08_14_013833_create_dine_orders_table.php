@@ -24,10 +24,10 @@ return new class extends Migration
             $table->foreignId('transaction_id')->nullable()->constrained('transactions')->nullOnDelete();
             $table->integer('subtotal')->default(0);
             $table->integer('item_count')->default(0);
+            $table->timestamp('submitted_at')->nullable();
             $table->timestamps();
 
             $table->index('status');
-            $table->index('access_token');
             $table->index('submitted_at');
         });
     }
